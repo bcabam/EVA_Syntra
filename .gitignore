@@ -1,0 +1,29 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/caches/
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.DS_Store
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Logs y temporales
+*.log
+*.tmp
+Thumbs.db
+
+# Backend / secretos
+conexion.php
+vendor/
+.env
+*.pem
